@@ -10,7 +10,7 @@ require (
 	github.com/cisco-open/operator-tools v0.38.0
 	github.com/go-logr/logr v1.4.4
 	github.com/json-iterator/go v1.1.12
-	github.com/nukleros/desired v0.1.1
+	github.com/nukleros/desired v0.1.2
 	k8s.io/api v0.37.0
 	k8s.io/apiextensions-apiserver v0.37.0
 	k8s.io/apimachinery v0.37.0
